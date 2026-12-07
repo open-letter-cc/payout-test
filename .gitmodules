@@ -1,0 +1,3 @@
+[submodule ".openletter/payout"]
+	path = .openletter/payout
+	url = https://github.com/open-letter-cc/payments
